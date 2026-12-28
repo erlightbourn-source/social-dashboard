@@ -223,7 +223,7 @@ function drawTrend(hist) {
   trendChart = new Chart(el, {
     type: "line",
     data: {
-      labels: hist.map(h => new Date(h.date).toLocaleDateString()),
+      labels: hist.map(h => new Date(h.date + "T00:00:00").toLocaleDateString()),
       datasets: [{
         label: "Total followers",
         data: hist.map(h => h.followers),
